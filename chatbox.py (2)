@@ -1,0 +1,89 @@
+print("=" * 45)
+print("      RULE-BASED CHATBOT")
+print("=" * 45)
+
+name = input("Enter your name: ")
+
+print("\nHello", name + "!")
+print("Welcome to the Rule-Based Chatbot.")
+print("Type 'menu' to see available questions.")
+print("Type 'bye' to exit.\n")
+
+count = 0
+
+while True:
+
+    user = input("You : ").lower().strip()
+    count += 1
+
+    if user == "":
+        print("Bot : Please enter a question.")
+
+    elif user == "hi" or user == "hello":
+        print("Bot : Hello", name + "!")
+
+    elif user == "how are you":
+        print("Bot : I am fine. Thank you!")
+
+    elif user == "who are you":
+        print("Bot : I am RuleBot, a rule-based chatbot.")
+
+    elif user == "what is your name":
+        print("Bot : My name is RuleBot.")
+
+    elif user == "who created you":
+        print("Bot : I was created by Sushmitha RS.")
+
+    elif user == "where are you":
+        print("Bot : I live inside this Python program.")
+
+    elif user == "who am i":
+        print("Bot : You are", name + ".")
+
+    elif user == "what can you do":
+        print("Bot : I can answer simple predefined questions.")
+
+    elif user == "can you help me":
+        print("Bot : Yes! I will try my best.")
+
+    elif user == "what is python":
+        print("Bot : Python is a popular programming language.")
+
+    elif user == "what is ai":
+        print("Bot : AI stands for Artificial Intelligence.")
+
+    elif user == "tell me a joke":
+        print("Bot : Why did the computer go to school?")
+        print("Bot : To improve its byte!")
+
+    elif user == "thank you":
+        print("Bot : You're welcome!")
+
+    elif user == "menu":
+        print("\nAvailable Questions")
+        print("--------------------")
+        print("hi / hello")
+        print("how are you")
+        print("who are you")
+        print("what is your name")
+        print("who created you")
+        print("where are you")
+        print("who am i")
+        print("what can you do")
+        print("can you help me")
+        print("what is python")
+        print("what is ai")
+        print("tell me a joke")
+        print("thank you")
+        print("bye")
+
+    elif user == "bye":
+        print("\nBot : Thank you for chatting,", name + "!")
+        print("Bot : Questions asked =", count)
+        print("Bot : Goodbye!")
+        break
+
+    else:
+        print("Bot : Sorry! I don't understand that question.")
+
+print("\nProgram Ended Successfully.")
